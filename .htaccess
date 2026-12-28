@@ -1,0 +1,24 @@
+# Redirect 301 & 404 Custom — batucamping.web.id
+RewriteEngine On
+
+# 1. Paket & Booking lama -> 1-langkah 301 langsung ke web utama (berlaku untuk www maupun non-www, strip query string)
+RewriteRule ^paket-sunrise1\.html$ https://www.batusunrisecamp.com/paket-sunrise1? [R=301,L]
+RewriteRule ^paket-sunrise2\.html$ https://www.batusunrisecamp.com/paket-sunrise2? [R=301,L]
+RewriteRule ^paket-sunrise3\.html$ https://www.batusunrisecamp.com/paket-sunrise3? [R=301,L]
+RewriteRule ^booking\.html$ https://www.batusunrisecamp.com/paket? [R=301,L]
+RewriteRule ^booking-sunrise1\.html$ https://www.batusunrisecamp.com/paket-sunrise1? [R=301,L]
+RewriteRule ^booking-sunrise2\.html$ https://www.batusunrisecamp.com/paket-sunrise2? [R=301,L]
+RewriteRule ^booking-sunrise3\.html$ https://www.batusunrisecamp.com/paket-sunrise3? [R=301,L]
+
+# 2. Artikel lama yang 404 -> 1-langkah 301 ke halaman setopik yang live (non-www)
+RewriteRule ^cara-booking-glamping-batu-camping\.html$ https://batucamping.web.id/cara-booking-glamping-untuk-meeting.html? [R=301,L]
+RewriteRule ^panduan-lengkap-camping-di-batu-2026\.html$ https://batucamping.web.id/panduan-camping-di-batu/? [R=301,L]
+RewriteRule ^corporate-outing-batu-camping\.html$ https://batucamping.web.id/gathering-kantor-camping-batu.html? [R=301,L]
+RewriteRule ^tips-camping-batu-untuk-pemula\.html$ https://batucamping.web.id/tips-berkemah-untuk-pemula-panduan-aman-dan-nyaman.html? [R=301,L]
+
+# 3. Satu versi domain resmi: www -> non-www
+RewriteCond %{HTTP_HOST} ^www\.batucamping\.web\.id$ [NC]
+RewriteRule ^(.*)$ https://batucamping.web.id/$1 [R=301,L]
+
+# 4. Halaman 404 custom
+ErrorDocument 404 /404.html

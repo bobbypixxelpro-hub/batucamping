@@ -1,0 +1,70 @@
+{
+  "redirects": [
+    {
+      "source": "/paket-sunrise1.html",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise1",
+      "statusCode": 301
+    },
+    {
+      "source": "/paket-sunrise2.html",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise2",
+      "statusCode": 301
+    },
+    {
+      "source": "/paket-sunrise3.html",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise3",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking.html",
+      "destination": "https://www.batusunrisecamp.com/paket",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking-sunrise1.html",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise1",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking-sunrise2.html",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise2",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking-sunrise3.html",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise3",
+      "statusCode": 301
+    },
+    {
+      "source": "/cara-booking-glamping-batu-camping.html",
+      "destination": "https://batucamping.web.id/cara-booking-glamping-untuk-meeting.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/panduan-lengkap-camping-di-batu-2026.html",
+      "destination": "https://batucamping.web.id/panduan-camping-di-batu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/corporate-outing-batu-camping.html",
+      "destination": "https://batucamping.web.id/gathering-kantor-camping-batu.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/tips-camping-batu-untuk-pemula.html",
+      "destination": "https://batucamping.web.id/tips-berkemah-untuk-pemula-panduan-aman-dan-nyaman.html",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.batucamping.web.id"
+        }
+      ],
+      "destination": "https://batucamping.web.id/:path",
+      "statusCode": 301
+    }
+  ]
+}

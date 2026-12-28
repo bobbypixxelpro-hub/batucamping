@@ -1,0 +1,32 @@
+# Cloudflare Pages / Netlify Redirects (301)
+
+# 1. Paket & Booking lama (www maupun non-www) -> 1-langkah 301 ke web utama
+https://www.batucamping.web.id/paket-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1 301!
+https://www.batucamping.web.id/paket-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2 301!
+https://www.batucamping.web.id/paket-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3 301!
+https://www.batucamping.web.id/booking.html https://www.batusunrisecamp.com/paket 301!
+https://www.batucamping.web.id/booking-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1 301!
+https://www.batucamping.web.id/booking-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2 301!
+https://www.batucamping.web.id/booking-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3 301!
+
+/paket-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1 301!
+/paket-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2 301!
+/paket-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3 301!
+/booking.html https://www.batusunrisecamp.com/paket 301!
+/booking-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1 301!
+/booking-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2 301!
+/booking-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3 301!
+
+# 2. Artikel 404 lama -> setopik yang live
+https://www.batucamping.web.id/cara-booking-glamping-batu-camping.html https://batucamping.web.id/cara-booking-glamping-untuk-meeting.html 301!
+https://www.batucamping.web.id/panduan-lengkap-camping-di-batu-2026.html https://batucamping.web.id/panduan-camping-di-batu/ 301!
+https://www.batucamping.web.id/corporate-outing-batu-camping.html https://batucamping.web.id/gathering-kantor-camping-batu.html 301!
+https://www.batucamping.web.id/tips-camping-batu-untuk-pemula.html https://batucamping.web.id/tips-berkemah-untuk-pemula-panduan-aman-dan-nyaman.html 301!
+
+/cara-booking-glamping-batu-camping.html /cara-booking-glamping-untuk-meeting.html 301!
+/panduan-lengkap-camping-di-batu-2026.html /panduan-camping-di-batu/ 301!
+/corporate-outing-batu-camping.html /gathering-kantor-camping-batu.html 301!
+/tips-camping-batu-untuk-pemula.html /tips-berkemah-untuk-pemula-panduan-aman-dan-nyaman.html 301!
+
+# 3. www -> non-www
+https://www.batucamping.web.id/* https://batucamping.web.id/:splat 301!

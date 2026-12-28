@@ -1,0 +1,5 @@
+# robots.txt — STAGING ONLY (Netlify QA)
+# WAJIB diganti dengan isi robots.production.txt saat promosi ke domain utama batucamping.web.id
+
+User-agent: *
+Disallow: /

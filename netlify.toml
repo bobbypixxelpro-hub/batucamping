@@ -1,0 +1,22 @@
+# Netlify configuration — STAGING MODE (QA sebelum domain utama batucamping.web.id)
+# PENTING: Saat promosi ke produksi di domain utama batucamping.web.id,
+# HAPUS atau nonaktifkan blok X-Robots-Tag = "noindex, nofollow" di bawah ini
+# dan ganti robots.txt dengan robots.production.txt!
+
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+
+[[headers]]
+  for = "/image/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/favicon.ico"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
