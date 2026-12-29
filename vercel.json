@@ -1,38 +1,73 @@
 {
   "redirects": [
     {
+      "source": "/paket-sunrise1",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
+      "statusCode": 301
+    },
+    {
       "source": "/paket-sunrise1.html",
-      "destination": "https://www.batusunrisecamp.com/paket-sunrise1",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
+      "statusCode": 301
+    },
+    {
+      "source": "/paket-sunrise2",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
       "statusCode": 301
     },
     {
       "source": "/paket-sunrise2.html",
-      "destination": "https://www.batusunrisecamp.com/paket-sunrise2",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
+      "statusCode": 301
+    },
+    {
+      "source": "/paket-sunrise3",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
       "statusCode": 301
     },
     {
       "source": "/paket-sunrise3.html",
-      "destination": "https://www.batusunrisecamp.com/paket-sunrise3",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking",
+      "destination": "https://www.batusunrisecamp.com/paket?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
       "statusCode": 301
     },
     {
       "source": "/booking.html",
-      "destination": "https://www.batusunrisecamp.com/paket",
+      "destination": "https://www.batusunrisecamp.com/paket?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking-sunrise1",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
       "statusCode": 301
     },
     {
       "source": "/booking-sunrise1.html",
-      "destination": "https://www.batusunrisecamp.com/paket-sunrise1",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking-sunrise2",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
       "statusCode": 301
     },
     {
       "source": "/booking-sunrise2.html",
-      "destination": "https://www.batusunrisecamp.com/paket-sunrise2",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
+      "statusCode": 301
+    },
+    {
+      "source": "/booking-sunrise3",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
       "statusCode": 301
     },
     {
       "source": "/booking-sunrise3.html",
-      "destination": "https://www.batusunrisecamp.com/paket-sunrise3",
+      "destination": "https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect",
       "statusCode": 301
     },
     {
@@ -65,6 +100,20 @@
       ],
       "destination": "https://batucamping.web.id/:path",
       "statusCode": 301
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/panduan-camping-di-batu",
+      "destination": "/panduan-camping-di-batu/index.html"
+    },
+    {
+      "source": "/persiapan-camping-di-batu",
+      "destination": "/persiapan-camping-di-batu/index.html"
+    },
+    {
+      "source": "/:slug([^/.]+)",
+      "destination": "/:slug.html"
     }
   ]
 }

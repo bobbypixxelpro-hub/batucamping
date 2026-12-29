@@ -1,21 +1,35 @@
 # Cloudflare Pages / Netlify Redirects (301)
 
-# 1. Paket & Booking lama (www maupun non-www) -> 1-langkah 301 ke web utama
-https://www.batucamping.web.id/paket-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1 301!
-https://www.batucamping.web.id/paket-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2 301!
-https://www.batucamping.web.id/paket-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3 301!
-https://www.batucamping.web.id/booking.html https://www.batusunrisecamp.com/paket 301!
-https://www.batucamping.web.id/booking-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1 301!
-https://www.batucamping.web.id/booking-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2 301!
-https://www.batucamping.web.id/booking-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3 301!
+# 1. Paket & Booking lama (bersih dan .html, www maupun non-www) -> 1-langkah 301 ke web utama dengan UTM
+https://www.batucamping.web.id/paket-sunrise1 https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/paket-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/paket-sunrise2 https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/paket-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/paket-sunrise3 https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/paket-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/booking https://www.batusunrisecamp.com/paket?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/booking.html https://www.batusunrisecamp.com/paket?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/booking-sunrise1 https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/booking-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/booking-sunrise2 https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/booking-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/booking-sunrise3 https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+https://www.batucamping.web.id/booking-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
 
-/paket-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1 301!
-/paket-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2 301!
-/paket-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3 301!
-/booking.html https://www.batusunrisecamp.com/paket 301!
-/booking-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1 301!
-/booking-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2 301!
-/booking-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3 301!
+/paket-sunrise1 https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/paket-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/paket-sunrise2 https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/paket-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/paket-sunrise3 https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/paket-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/booking https://www.batusunrisecamp.com/paket?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/booking.html https://www.batusunrisecamp.com/paket?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/booking-sunrise1 https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/booking-sunrise1.html https://www.batusunrisecamp.com/paket-sunrise1?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/booking-sunrise2 https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/booking-sunrise2.html https://www.batusunrisecamp.com/paket-sunrise2?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/booking-sunrise3 https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
+/booking-sunrise3.html https://www.batusunrisecamp.com/paket-sunrise3?utm_source=batucamping&utm_medium=referral&utm_campaign=redirect 301!
 
 # 2. Artikel 404 lama -> setopik yang live
 https://www.batucamping.web.id/cara-booking-glamping-batu-camping.html https://batucamping.web.id/cara-booking-glamping-untuk-meeting.html 301!
